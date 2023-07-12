@@ -1,1 +1,1 @@
-ⓒ 2022. Apple Developer Academy @ POSTECH Team ZESTY all rights reserved.
+ⓒ 2023. Lito all rights reserved.
